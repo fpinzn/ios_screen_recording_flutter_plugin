@@ -1,0 +1,53 @@
+# Flutter & Dart
+.dart_tool/
+.packages
+.pub/
+build/
+.melos_tool/
+
+# Flutter plugin registry files
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# Lockfiles (keep example/pubspec.lock, ignore root lockfile)
+/pubspec.lock
+
+# Coverage
+coverage/
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# iOS / Xcode
+**/DerivedData/
+**/build/
+**/*.xcworkspace/
+**/xcuserdata/
+**/*.moved-aside
+**/*.pbxuser
+**/*.mode1v3
+**/*.mode2v3
+**/*.perspectivev3
+
+# CocoaPods
+**/Pods/
+**/Podfile.lock
+
+# Flutter iOS generated files
+**/Flutter/Flutter.podspec
+**/Flutter/Generated.xcconfig
+**/Flutter/flutter_export_environment.sh
+**/Flutter/.last_build_id
+**/Flutter/ephemeral/
+
+# Generated registrant (created by Flutter tooling)
+**/GeneratedPluginRegistrant.*
+
+# Example app specific
+example/build/
